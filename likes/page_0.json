@@ -1,0 +1,72 @@
+[
+  {
+    "id": "dummy_song_1",
+    "title": "Midnight Rain",
+    "artist": "Arijit Nova",
+    "durationMs": 180000,
+    "thumbnailUrl": "https://picsum.photos/seed/song0/200"
+  },
+  {
+    "id": "dummy_song_2",
+    "title": "Neon Pulse",
+    "artist": "Kavi",
+    "durationMs": 197000,
+    "thumbnailUrl": "https://picsum.photos/seed/song1/200"
+  },
+  {
+    "id": "dummy_song_3",
+    "title": "Monsoon Drive",
+    "artist": "Lofi Collective",
+    "durationMs": 214000,
+    "thumbnailUrl": "https://picsum.photos/seed/song2/200"
+  },
+  {
+    "id": "dummy_song_4",
+    "title": "Velvet Sky",
+    "artist": "Tara",
+    "durationMs": 231000,
+    "thumbnailUrl": "https://picsum.photos/seed/song3/200"
+  },
+  {
+    "id": "dummy_song_5",
+    "title": "Starlight Echo",
+    "artist": "Pranav",
+    "durationMs": 248000,
+    "thumbnailUrl": "https://picsum.photos/seed/song4/200"
+  },
+  {
+    "id": "dummy_song_6",
+    "title": "Ocean Glass",
+    "artist": "Arijit Nova",
+    "durationMs": 265000,
+    "thumbnailUrl": "https://picsum.photos/seed/song5/200"
+  },
+  {
+    "id": "dummy_song_7",
+    "title": "Saffron Beats",
+    "artist": "Kavi",
+    "durationMs": 282000,
+    "thumbnailUrl": "https://picsum.photos/seed/song6/200"
+  },
+  {
+    "id": "dummy_song_8",
+    "title": "Lo-Fi Chai",
+    "artist": "Lofi Collective",
+    "durationMs": 299000,
+    "thumbnailUrl": "https://picsum.photos/seed/song7/200"
+  },
+  {
+    "id": "dummy_song_9",
+    "title": "Night Train",
+    "artist": "Tara",
+    "durationMs": 316000,
+    "thumbnailUrl": "https://picsum.photos/seed/song8/200"
+  },
+  {
+    "id": "dummy_song_10",
+    "title": "Golden Hour",
+    "artist": "Pranav",
+    "durationMs": 333000,
+    "thumbnailUrl": "https://picsum.photos/seed/song9/200"
+  }
+]
