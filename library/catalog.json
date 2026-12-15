@@ -1,0 +1,70 @@
+{
+  "albums": [
+    {
+      "id": "alb_1",
+      "title": "After Hours (Dummy)",
+      "artist": "Arijit Nova",
+      "year": 2026,
+      "trackCount": 12
+    },
+    {
+      "id": "alb_2",
+      "title": "Monsoon Tapes",
+      "artist": "Lofi Collective",
+      "year": 2025,
+      "trackCount": 8
+    },
+    {
+      "id": "alb_3",
+      "title": "Electric Horizon",
+      "artist": "Tara",
+      "year": 2026,
+      "trackCount": 10
+    }
+  ],
+  "playlists": [
+    {
+      "id": "pl_1",
+      "title": "iamprajwalin's Late Night Mix",
+      "songCount": 6,
+      "coverUrl": "https://picsum.photos/seed/pl1/200"
+    },
+    {
+      "id": "pl_2",
+      "title": "Coding & Chill",
+      "songCount": 4,
+      "coverUrl": "https://picsum.photos/seed/pl2/200"
+    }
+  ],
+  "artists": [
+    {
+      "id": "art_1",
+      "name": "Arijit Nova",
+      "followers": "1.2M"
+    },
+    {
+      "id": "art_2",
+      "name": "Lofi Collective",
+      "followers": "420K"
+    },
+    {
+      "id": "art_3",
+      "name": "Tara",
+      "followers": "890K"
+    }
+  ],
+  "podcasts": [
+    {
+      "id": "pod_1",
+      "title": "Indie Builders India",
+      "host": "Tech & Music",
+      "episodeCount": 24
+    },
+    {
+      "id": "pod_2",
+      "title": "Sound Design Deep Dive",
+      "host": "AudioLab",
+      "episodeCount": 15
+    }
+  ]
+}
